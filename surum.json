@@ -1,6 +1,6 @@
 {
-  "kod": 36,
-  "ad": "1.14",
-  "not": "Konum listesine ülkeler, şehirler ve Türkiye'nin 973 ilçesi eklendi. Arama kutusu geldi. Yurt dışı vakitleri düzeltildi.",
-  "sha256": "7647d186c481181fb79b831f8204b75480107eb5292e87c78316fafe121ebb76"
+  "kod": 37,
+  "ad": "1.15",
+  "not": "İlk açılış için kurulum ekranları eklendi. Hakkında sayfasından yeniden açabilirsiniz.",
+  "sha256": "8ebb9454a6f9581f37b1d681011b222903cd6e8f1f8cc725355db2b1ae18ea79"
 }
