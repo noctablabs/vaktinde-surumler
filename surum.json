@@ -1,6 +1,6 @@
 {
-  "kod": 39,
-  "ad": "1.15.2",
-  "not": "Kurulum ekranındaki görüntü hatası düzeltildi, giriş ekranı yenilendi.",
-  "sha256": "681f3adf85802894961eb46e1336bc26c3c0b6349cef6c3a6f65ad78d7da2221"
+  "kod": 40,
+  "ad": "1.15.3",
+  "not": "Kurulumda yazı boyutu artık gerçek ana ekranın üstünde seçiliyor.",
+  "sha256": "776188c261c6ca95119b1d5f77a5b1558b08adeac62cbc33e746ce39d70e0f6d"
 }
