@@ -1,6 +1,6 @@
 {
-  "kod": 30,
-  "ad": "1.12",
-  "not": "Beyaz zeminli, kabartmalı yeni simge.",
-  "sha256": "1320b8016901d99b60f3a572c7c7b8807c788d9bd0c6c1ce5cd05203a1d69165"
+  "kod": 31,
+  "ad": "1.12.1",
+  "not": "Simgenin siyahı koyulaştırıldı.",
+  "sha256": "7572a5c0b65811c144138a625d8b4888beb1dcd55e89ac6b531414efe88d219b"
 }
