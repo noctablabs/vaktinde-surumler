@@ -1,6 +1,6 @@
 {
-  "kod": 48,
-  "ad": "1.23",
-  "not": "Vakit bitmeden uyarı: son 5, 10 veya 15 dakika seçilebilir",
-  "sha256": "a4ecf351ebd69746d8a0ca106cd754e3794dd99b0e0a940087619496044959a8"
+  "kod": 49,
+  "ad": "1.24",
+  "not": "İsteğe bağlı: vakitler bildirim çubuğunda sürekli görünür",
+  "sha256": "bd75b6014ebbcacb6dab6fda5dc2051fed0b62f40b4d38f950551d44dca5a745"
 }
