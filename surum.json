@@ -1,6 +1,6 @@
 {
-  "kod": 43,
-  "ad": "1.18",
-  "not": "Yeni Zikir sayfası: kendi zikrinizi ve virdinizi ekleyin, okudukça işaretleyin, istediğiniz zaman hatırlatalım.",
-  "sha256": "c3df8ebd7459411dacac3967327fd56f5d4165b876986477056d9c78bcd7ce62"
+  "kod": 44,
+  "ad": "1.19",
+  "not": "Yeni vakit sesleri: Ayarlar, Ses ve Bildirimler, Vakit sesi",
+  "sha256": "67be320dfdb1989d8b73c19ea281912830dd8a32c2c048d491ebf1643c380d54"
 }
