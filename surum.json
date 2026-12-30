@@ -1,6 +1,6 @@
 {
-  "kod": 40,
-  "ad": "1.15.3",
-  "not": "Kurulumda yazı boyutu artık gerçek ana ekranın üstünde seçiliyor.",
-  "sha256": "776188c261c6ca95119b1d5f77a5b1558b08adeac62cbc33e746ce39d70e0f6d"
+  "kod": 41,
+  "ad": "1.16",
+  "not": "Yeni yazı boyu: En büyük. Kurulumda yazı seçimi ve bildirim sorusu sadeleşti.",
+  "sha256": "35e966bfa604e7140e97bbf680ae2123f231c581d8f6c7a09f129037f127ff50"
 }
