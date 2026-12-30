@@ -1,6 +1,6 @@
 {
-  "kod": 34,
-  "ad": "1.13.2",
-  "not": "Tarih satırı logodan biraz uzaklaştırıldı.",
-  "sha256": "b4e5dbc71bbc8ade7c20e5df2c5c8866eb9ebed8ba7b4a5935b0d870959b73d9"
+  "kod": 35,
+  "ad": "1.13.3",
+  "not": "Tarih artık kıble ekranında da görünüyor.",
+  "sha256": "6182524138c2f45a8d62c7e4e0e2e9b0c1ab44f66b8751ca3596bdc200ec3868"
 }
