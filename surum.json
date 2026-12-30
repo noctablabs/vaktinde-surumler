@@ -1,6 +1,6 @@
 {
-  "kod": 35,
-  "ad": "1.13.3",
-  "not": "Tarih artık kıble ekranında da görünüyor.",
-  "sha256": "6182524138c2f45a8d62c7e4e0e2e9b0c1ab44f66b8751ca3596bdc200ec3868"
+  "kod": 36,
+  "ad": "1.14",
+  "not": "Konum listesine ülkeler, şehirler ve Türkiye'nin 973 ilçesi eklendi. Arama kutusu geldi. Yurt dışı vakitleri düzeltildi.",
+  "sha256": "7647d186c481181fb79b831f8204b75480107eb5292e87c78316fafe121ebb76"
 }
