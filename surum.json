@@ -1,6 +1,6 @@
 {
-  "kod": 44,
-  "ad": "1.19",
-  "not": "Yeni vakit sesleri: Ayarlar, Ses ve Bildirimler, Vakit sesi",
-  "sha256": "67be320dfdb1989d8b73c19ea281912830dd8a32c2c048d491ebf1643c380d54"
+  "kod": 45,
+  "ad": "1.20",
+  "not": "Vakit sesleri daha yüksek",
+  "sha256": "27bd9cf95645f4b1971704b3607b05506f5866de94297d8ee873e7546d181843"
 }
