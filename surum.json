@@ -1,6 +1,6 @@
 {
-  "kod": 42,
-  "ad": "1.17",
-  "not": "Vakit bildirimleri de kart olarak çıkıyor. Telefon açıkken göstermek için izin anlatımı eklendi.",
-  "sha256": "1873aee85f07e0479a92687c0c14e187934490e51fcb9a1e2954c38b88cd81c9"
+  "kod": 43,
+  "ad": "1.18",
+  "not": "Yeni Zikir sayfası: kendi zikrinizi ve virdinizi ekleyin, okudukça işaretleyin, istediğiniz zaman hatırlatalım.",
+  "sha256": "c3df8ebd7459411dacac3967327fd56f5d4165b876986477056d9c78bcd7ce62"
 }
