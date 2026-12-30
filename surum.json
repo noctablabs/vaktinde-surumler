@@ -1,6 +1,6 @@
 {
-  "kod": 32,
-  "ad": "1.13",
-  "not": "Ana sayfada Vaktinde yazısının yanına logo eklendi.",
-  "sha256": "8885f2ff2675f8a4e28d2ce439fe487dbaa45616065e25fb62e8be4dd3297977"
+  "kod": 33,
+  "ad": "1.13.1",
+  "not": "Ana sayfaya logo eklendi. Uygulama her açılışta yeni sürüme bakıyor.",
+  "sha256": "d5fc21cbee0558173e5cda46cb64586a2a5e12e7d62f8ad48a0f28e062885fa6"
 }
