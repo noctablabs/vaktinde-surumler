@@ -1,6 +1,6 @@
 {
-  "kod": 47,
-  "ad": "1.22",
-  "not": "Vakit sesleri telefonda daha yüksek; ses düzeyi çubuğu kaldırıldı",
-  "sha256": "6c1abde6d3206b3fbd0cab9f6b8adbb11bfbc9336013434d8315591cd92b6b13"
+  "kod": 48,
+  "ad": "1.23",
+  "not": "Vakit bitmeden uyarı: son 5, 10 veya 15 dakika seçilebilir",
+  "sha256": "a4ecf351ebd69746d8a0ca106cd754e3794dd99b0e0a940087619496044959a8"
 }
