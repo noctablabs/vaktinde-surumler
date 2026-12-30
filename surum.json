@@ -1,6 +1,6 @@
 {
-  "kod": 31,
-  "ad": "1.12.1",
-  "not": "Simgenin siyahı koyulaştırıldı.",
-  "sha256": "7572a5c0b65811c144138a625d8b4888beb1dcd55e89ac6b531414efe88d219b"
+  "kod": 32,
+  "ad": "1.13",
+  "not": "Ana sayfada Vaktinde yazısının yanına logo eklendi.",
+  "sha256": "8885f2ff2675f8a4e28d2ce439fe487dbaa45616065e25fb62e8be4dd3297977"
 }
