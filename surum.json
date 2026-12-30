@@ -1,6 +1,6 @@
 {
-  "kod": 37,
-  "ad": "1.15",
-  "not": "İlk açılış için kurulum ekranları eklendi. Hakkında sayfasından yeniden açabilirsiniz.",
-  "sha256": "8ebb9454a6f9581f37b1d681011b222903cd6e8f1f8cc725355db2b1ae18ea79"
+  "kod": 38,
+  "ad": "1.15.1",
+  "not": "Kurulum ekranları sadeleşti.",
+  "sha256": "4bdcdc6dcdd5570b306e47a2ee78bd1e7b0078564c306cc1fe709fb8cb1d1ad3"
 }
