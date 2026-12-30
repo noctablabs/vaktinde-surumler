@@ -1,6 +1,6 @@
 {
-  "kod": 46,
-  "ad": "1.21",
-  "not": "Vakit sesi sayfasına ses düzeyi ayarı",
-  "sha256": "6e94a3b360ba3667ce7f0dbd06fc4afea991bc7093308e20fdeb0b8a2b828dfd"
+  "kod": 47,
+  "ad": "1.22",
+  "not": "Vakit sesleri telefonda daha yüksek; ses düzeyi çubuğu kaldırıldı",
+  "sha256": "6c1abde6d3206b3fbd0cab9f6b8adbb11bfbc9336013434d8315591cd92b6b13"
 }
