@@ -1,6 +1,6 @@
 {
-  "kod": 26,
-  "ad": "1.10.2",
-  "not": "Otomatik güncelleme denemesi. Uygulamada başka değişiklik yok.",
-  "sha256": "145fd8ec5c82246bb4d76c3166f198ce4fb203237ad6b294f83533e405294700"
+  "kod": 27,
+  "ad": "1.11",
+  "not": "Yeni uygulama simgesi.",
+  "sha256": "bd406d3ee18dc6f6bf9d8c7cedb3b8f5d87d05093b74dacb87a2f93cbba076a8"
 }
