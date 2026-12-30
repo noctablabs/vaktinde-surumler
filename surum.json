@@ -1,6 +1,6 @@
 {
-  "kod": 38,
-  "ad": "1.15.1",
-  "not": "Kurulum ekranları sadeleşti.",
-  "sha256": "4bdcdc6dcdd5570b306e47a2ee78bd1e7b0078564c306cc1fe709fb8cb1d1ad3"
+  "kod": 39,
+  "ad": "1.15.2",
+  "not": "Kurulum ekranındaki görüntü hatası düzeltildi, giriş ekranı yenilendi.",
+  "sha256": "681f3adf85802894961eb46e1336bc26c3c0b6349cef6c3a6f65ad78d7da2221"
 }
