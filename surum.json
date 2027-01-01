@@ -1,6 +1,6 @@
 {
-  "kod": 49,
-  "ad": "1.24",
-  "not": "İsteğe bağlı: vakitler bildirim çubuğunda sürekli görünür",
-  "sha256": "bd75b6014ebbcacb6dab6fda5dc2051fed0b62f40b4d38f950551d44dca5a745"
+  "kod": 50,
+  "ad": "1.25",
+  "not": "Zikir yazımları düzeltildi: Subhanallah, Elhamdulillah, Euzu",
+  "sha256": "7639899c7257240d098cb479e6e858cf821c0cd29ded6b943d46586693fb5c7a"
 }
