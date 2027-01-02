@@ -1,6 +1,6 @@
 {
-  "kod": 52,
-  "ad": "1.27",
-  "not": "Zikirlerin Arapçası eklendi; zikirler tek tek, sade açılıyor",
-  "sha256": "12ba23b722b5923a27feb642d549d5fb0cce0eef1f3ab05730ef5ff1b861eca4"
+  "kod": 53,
+  "ad": "1.28",
+  "not": "Zikir listesinde Türkçe anlamlar geri geldi",
+  "sha256": "2d83a60c926b69adf3df91c1dc2489b75675bc33433b8a7a4dd301889317bf8e"
 }
