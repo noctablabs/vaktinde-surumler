@@ -1,7 +1,7 @@
 {
   "kod": 59,
   "ad": "1.34",
-  "not": "Muttebi daveti: haftada üç akşam sessiz bildirim, diğer günler ana sayfada bir kez",
+  "not": "Gündüz her saat başı ayrı bir zikir hatırlatılır. Muttebi videoları ve sitesi eklendi. İkisi de Ayarlar'dan kapatılabilir.",
   "sha256": "87eb054b2c487a0c86a384fdd3c4140c358cdf47c9eb6c26d43d985809e8add0",
   "dosya": "deneme.apk"
 }
