@@ -1,6 +1,6 @@
 {
-  "kod": 51,
-  "ad": "1.26",
-  "not": "Sabah, akşam ve gün içi zikirleri eklendi",
-  "sha256": "fc2ea36f9f4aefbcac394dbf1e1431bb7c489607877aab01cbe7b0f6721cbd26"
+  "kod": 52,
+  "ad": "1.27",
+  "not": "Zikirlerin Arapçası eklendi; zikirler tek tek, sade açılıyor",
+  "sha256": "12ba23b722b5923a27feb642d549d5fb0cce0eef1f3ab05730ef5ff1b861eca4"
 }
