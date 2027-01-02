@@ -1,7 +1,7 @@
 {
-  "kod": 54,
-  "ad": "1.29",
-  "not": "Küçük iyileştirmeler",
-  "sha256": "9539360b834292e726353ba9c0da2d84cf8070868dd7d67be2f8b9ea0e0b6614",
+  "kod": 55,
+  "ad": "1.30",
+  "not": "Gündüz her saat başı ayrı bir zikir hatırlatılır; Ayarlar'dan kapatılabilir",
+  "sha256": "a3998d1f1c47535b4c5224cef3fea44efa4d93b39e92526f2810e82fefdba260",
   "dosya": "deneme.apk"
 }
