@@ -1,7 +1,7 @@
 {
-  "kod": 57,
-  "ad": "1.32",
-  "not": "Muttebi kanalı ve sitesi eklendi",
-  "sha256": "7e236b6d2bfeb365ba4362fe47ecfbd41d86f4165f99238863e93812d611aae6",
+  "kod": 58,
+  "ad": "1.33",
+  "not": "Muttebi hatırlatması açılıp kapatılabilir",
+  "sha256": "31c236c5102877c0937d1309de268434c932300489f6bdc163a041843013fa4c",
   "dosya": "deneme.apk"
 }
